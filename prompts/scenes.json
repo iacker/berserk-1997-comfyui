@@ -1,0 +1,20 @@
+{
+  "guts": {
+    "seed": 19970407,
+    "width": 768,
+    "height": 1024,
+    "prompt": "masterpiece, best quality, amazing quality, berserk, guts, 1boy, solo, muscular male, black spiked hair, scarred face, one eye closed, black swordsman armor, enormous sword over shoulder, 1990s dark fantasy anime, traditional cel animation, heavy ink outlines, muted colors, dramatic shadows, hand-painted medieval background, film grain, serious expression"
+  },
+  "griffith": {
+    "seed": 19970408,
+    "width": 768,
+    "height": 1024,
+    "prompt": "masterpiece, best quality, amazing quality, berserk, griffith, 1boy, solo, long silver hair, elegant white armor, blue cape, calm expression, medieval castle, 1990s dark fantasy anime, traditional cel animation, heavy ink outlines, muted colors, hand-painted background, film grain"
+  },
+  "castle-battle": {
+    "seed": 19970409,
+    "width": 1216,
+    "height": 832,
+    "prompt": "masterpiece, best quality, amazing quality, berserk, guts, griffith, two men fighting, enormous sword against slender sword, ruined medieval castle courtyard, broken stone walls, soldiers in the distance, dynamic combat, 1990s dark fantasy anime, traditional cel animation, heavy ink outlines, muted colors, dramatic shadows, hand-painted background, film grain"
+  }
+}

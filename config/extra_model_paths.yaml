@@ -1,0 +1,4 @@
+runpod:
+  base_path: /workspace/models
+  checkpoints: checkpoints
+  loras: loras
