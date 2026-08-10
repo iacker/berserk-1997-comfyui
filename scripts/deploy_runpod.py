@@ -57,7 +57,7 @@ def main() -> None:
             "gpuTypeId": args.gpu,
             "name": args.name,
             "imageName": args.image,
-            "containerDiskInGb": 20,
+            "containerDiskInGb": 30,
             "volumeInGb": 25,
             "volumeMountPath": "/workspace",
             "ports": "8188/http,22/tcp",
@@ -83,6 +83,9 @@ def main() -> None:
         if ports:
             break
         time.sleep(10)
+    if not ports:
+        gql(key, "mutation($id:String!){podTerminate(input:{podId:$id})}", {"id": pod["id"]})
+        raise SystemExit("pod produced no runtime ports after 5 minutes and was terminated")
     state = {"id": pod["id"], "name": pod["name"], "costPerHr": pod["costPerHr"], "ports": ports}
     args.state.write_text(json.dumps(state, indent=2) + "\n")
     print(json.dumps(state, indent=2))
